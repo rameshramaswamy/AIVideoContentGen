@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+celery
+redis
+boto3
+pydantic
+pydantic-settings
+python-multipart
+orjson
+asyncpg
+sqlalchemy[asyncio]
